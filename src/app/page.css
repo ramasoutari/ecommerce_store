@@ -1,0 +1,19 @@
+.home-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  padding: 40px 20px;
+}
+
+.page-title {
+  font-size: 36px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.btn-container {
+  margin-top: 20px;
+}

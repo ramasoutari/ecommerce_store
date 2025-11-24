@@ -1,0 +1,31 @@
+.header {
+  background-color: #333;
+  color: white;
+  padding: 20px 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+}
+
+.nav a:hover {
+  background-color: #555;
+}
